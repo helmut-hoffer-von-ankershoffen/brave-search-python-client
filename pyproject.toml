@@ -77,6 +77,7 @@ dependencies = [
     "typer>=0.15.1",
     # Custom
     "tenacity>=9.1.2",
+    "httpx>=0.28.1",
     # Nothing yet
 ]
 
@@ -146,7 +147,7 @@ Changelog = "https://github.com/helmut-hoffer-von-ankershoffen/brave-search-pyth
 Issues = "https://github.com/helmut-hoffer-von-ankershoffen/brave-search-python-client/issues"
 
 [build-system]
-requires = ["hatchling==1.27.0"]
+requires = ["hatchling==1.33.0"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build]
